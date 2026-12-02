@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "notebooklm": {
+      "source": "PleasePrompto/notebooklm-skill",
+      "commit": "c80722d3f27d65e06b6579add201bf69b99101d0",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "a69a684fd49cedcbd9bac8731bdde7d25c2fdc4ad384ab64e3039fd08409325e"
+    }
+  }
+}
